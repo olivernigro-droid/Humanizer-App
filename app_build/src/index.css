@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight-base: #020617; /* Slate 950 */
+  --color-midnight-surface: #0f172a; /* Slate 900 */
+  --color-midnight-elevated: #1e293b; /* Slate 800 */
+  --color-midnight-border: #334155; /* Slate 700 */
+  --color-accent-primary: #3b82f6; /* Blue 500 */
+  --color-accent-hover: #2563eb; /* Blue 600 */
+}
+
+@layer base {
+  body {
+    background-color: var(--color-midnight-base);
+    color: #f8fafc; /* Slate 50 */
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
